@@ -1,0 +1,13 @@
+{
+  "entity": "minecraft:bat",
+  "replace_vanilla": false,
+  "drops": [
+    {
+      "item": "vanilla_threats_reimagined:bat_guano",
+      "min": 1,
+      "max": 2,
+      "chance": 0.35
+    }
+  ]
+}
+

@@ -1,0 +1,12 @@
+{
+  "block": "minecraft:short_grass",
+  "drops": [
+    {
+      "item": "vanilla_threats_reimagined:plant_fiber",
+      "min": 1,
+      "max": 2,
+      "chance": 0.18
+    }
+  ]
+}
+

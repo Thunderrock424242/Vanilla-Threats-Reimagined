@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "vanilla_threats_reimagined:flax_fiber"
+    },
+    {
+      "item": "vanilla_threats_reimagined:flax_fiber"
+    }
+  ],
+  "result": {
+    "id": "minecraft:string",
+    "count": 1
+  }
+}
+

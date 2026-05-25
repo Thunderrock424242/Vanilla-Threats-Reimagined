@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "vanilla_threats_reimagined:sulfur"
+    },
+    {
+      "item": "vanilla_threats_reimagined:saltpeter"
+    },
+    {
+      "item": "vanilla_threats_reimagined:bat_guano"
+    }
+  ],
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 3
+  }
+}
+

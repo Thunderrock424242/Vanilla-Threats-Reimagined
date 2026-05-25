@@ -1,0 +1,19 @@
+{
+  "entity": "minecraft:husk",
+  "replace_vanilla": true,
+  "drops": [
+    {
+      "item": "minecraft:rotten_flesh",
+      "min": 0,
+      "max": 2,
+      "chance": 0.55
+    },
+    {
+      "item": "vanilla_threats_reimagined:spoiled_meat",
+      "min": 1,
+      "max": 2,
+      "chance": 0.55
+    }
+  ]
+}
+

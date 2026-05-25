@@ -1,0 +1,12 @@
+{
+  "block": "minecraft:tuff",
+  "drops": [
+    {
+      "item": "vanilla_threats_reimagined:sulfur",
+      "min": 1,
+      "max": 1,
+      "chance": 0.035
+    }
+  ]
+}
+

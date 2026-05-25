@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "vanilla_threats_reimagined:plant_fiber"
+    },
+    {
+      "item": "vanilla_threats_reimagined:plant_fiber"
+    },
+    {
+      "item": "vanilla_threats_reimagined:plant_fiber"
+    }
+  ],
+  "result": {
+    "id": "minecraft:string",
+    "count": 1
+  }
+}
