@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "category": "misc",
   "ingredients": [
     {
       "item": "vanilla_threats_reimagined:sulfur"
@@ -12,8 +13,7 @@
     }
   ],
   "result": {
-    "id": "minecraft:gunpowder",
+    "item": "minecraft:gunpowder",
     "count": 3
   }
 }
-
